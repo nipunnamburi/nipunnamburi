@@ -5,7 +5,7 @@
 
 <div align="center">
 
-[![Nipun Namburi](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header&text=%3C%20Nipun%20Namburi%20%2F%3E&fontSize=44&fontColor=f8fafc&desc=Software%20Developer%20%7C%20AI%20%26%20LLM%20Builder%20%7C%20CS%20Student&descAlignY=72&descSize=17&fontAlignY=45)](https://portfolio-nipun3.vercel.app)
+[![Nipun Namburi](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header&text=Nipun%20Namburi&fontSize=48&fontColor=f8fafc&desc=Software%20Developer%20%7C%20AI%20%26amp%3B%20LLM%20Builder%20%7C%20CS%20Student&descAlignY=72&descSize=17&fontAlignY=45)](https://portfolio-nipun3.vercel.app)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=nipunnamburi&style=flat-square&color=0f172a)
 ![Followers](https://img.shields.io/github/followers/nipunnamburi?label=Followers&style=flat-square&color=3b82f6)
@@ -37,7 +37,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
 </p>
 
-<h3 align="center">📊 GitHub Activity 📊</h3>
+<!-- <h3 align="center">📊 GitHub Activity 📊</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nipunnamburi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
@@ -51,7 +51,7 @@
 <!-- Gradient Divider -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
 <h3 align="center">🧑‍💻 Frequently Used Tech 🧑‍💻</h3>
 
