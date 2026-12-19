@@ -19,35 +19,18 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
 </p>
 
-<a href="https://github.com/nipunnamburi">
-  <img src="https://images.weserv.nl/?url=https://github.com/nipunnamburi.png?v=4&h=260&w=260&fit=cover&mask=circle" align="right" width="240" alt="Nipun Namburi" />
-</a>
+<h3 align="center">👋 About Me</h3>
 
-```js
-"use curiosity";
-import { Person } from "india";
+<p align="center">
+  Hi, I'm <b>Nipun Namburi</b> — a Computer Science undergraduate at <b>GITAM (Deemed to be University), Hyderabad</b>.<br/>
+  I enjoy building practical software solutions, autonomous AI agents, backend APIs, and fast full-stack web applications.
+</p>
 
-new Person({
-  name: "Nipun Namburi",
-  title: "Software Developer & AI Builder",
-  education: "B.Tech CSE @ GITAM University, Hyderabad",
-  focus: ["AI/LLM Agents", "Backend APIs", "Full-Stack Web"],
-  email: "nipunnamburi@gmail.com",
-  portfolio: "https://portfolio-nipun3.vercel.app",
-}).introduce();
-```
-
-```sh
-~/nipunnamburi $ node index.js
-Hi, my name is Nipun Namburi — a CS undergrad from Hyderabad
-building practical software solutions and AI-powered applications.
-```
-
-- 🔭 Currently building **[AI Code Reviewer](https://github.com/nipunnamburi/ai-code-reviewer)** & **[Enterprise AI Agent](https://github.com/nipunnamburi/enterprise-ai-agent)**
-- 💬 Ask me about **Python, Java, TypeScript, FastAPI, SQL, REST APIs & AI/LLM integration**
+- 🔭 Currently working on **[AI Code Reviewer](https://github.com/nipunnamburi/ai-code-reviewer)** & **[Enterprise AI Agent](https://github.com/nipunnamburi/enterprise-ai-agent)**
+- 🤖 Interested in **AI/LLM integration**, **backend engineering**, and **scalable web applications**
+- 🌱 Exploring **LangGraph agents**, **hybrid RAG**, **API architecture**, and modern full-stack tooling
+- 💬 Ask me about **Python, Java, TypeScript, FastAPI, SQL, REST APIs & AI integration**
 - 📫 Reach me at **[nipunnamburi@gmail.com](mailto:nipunnamburi@gmail.com)**
-
-<br clear="right" />
 
 <!-- Gradient Divider -->
 <p align="center">
@@ -141,16 +124,18 @@ building practical software solutions and AI-powered applications.
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
 </p>
 
-<!--
-  Optional: Contribution Snake (uncomment after adding .github/workflows/snake.yml to nipunnamburi/nipunnamburi)
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake.svg" />
-      <img alt="github-snake" src="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake.svg" />
-    </picture>
-  </div>
--->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/nipunnamburi/nipunnamburi/output/github-snake.svg" />
+  </picture>
+</div>
+
+<!-- Gradient Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
+</p>
 
 <div align="center">
   <sub>Made with ❤️ by <a href="https://portfolio-nipun3.vercel.app"><b>Nipun Namburi</b></a> · <i>Building, learning, and improving one project at a time.</i></sub>
