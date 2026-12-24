@@ -30,8 +30,7 @@
 <!-- <h3 align="center">👋 About Me</h3> -->
 
 <p align="center">
-  Hi, I'm <b>Nipun Namburi</b> — a Computer Science undergraduate at <b>GITAM (Deemed to be University), Hyderabad</b>.<br/>
-  I enjoy building practical software solutions, autonomous AI agents, backend APIs, and fast full-stack web applications.</p>
+  Hi, I'm <b>Nipun Namburi</b> — a Computer Science undergraduate & I enjoy building practical software solutions, autonomous AI agents, backend APIs, and fast full-stack web applications.</p>
 
 <!-- - 🖥️ Visit my portfolio - **[Portfolio](https://nipunnamburi.runs-on.dev/)**
 - 🔭 Currently working on **[AI Code Reviewer](https://github.com/nipunnamburi/ai-code-reviewer)** & **[Enterprise AI Agent](https://github.com/nipunnamburi/enterprise-ai-agent)**
