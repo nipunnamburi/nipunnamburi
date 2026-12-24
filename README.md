@@ -1,42 +1,48 @@
-<!-- Gradient Divider -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
 <div align="center">
 
 [![Nipun Namburi](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header&text=Nipun%20Namburi&fontSize=48&fontColor=f8fafc&desc=Software%20Developer%20%7C%20AI%20%26amp%3B%20LLM%20Builder%20%7C%20CS%20Student&descAlignY=72&descSize=17&fontAlignY=45)](https://nipunnamburi.runs-on.dev)
 
-![Profile Views](https://komarev.com/ghpvc/?username=nipunnamburi&style=flat-square&color=0f172a)
+<!-- ![Profile Views](https://komarev.com/ghpvc/?username=nipunnamburi&style=flat-square&color=0f172a)
 ![Followers](https://img.shields.io/github/followers/nipunnamburi?label=Followers&style=flat-square&color=3b82f6)
 ![Stars](https://img.shields.io/github/stars/nipunnamburi?label=Stars&style=flat-square&color=f59e0b)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-nipun3.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-10b981?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-nipun3.vercel.app) -->
+
+</div>
+<!-- <h3 align="center">🤝 Connect With Me 🤝</h3> -->
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nipunnamburi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nipunnamburi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nipun3.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nipunnamburi@gmail.com)
 
 </div>
 
-<!-- Gradient Divider -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
-<h3 align="center">👋 About Me</h3>
+<!-- <h3 align="center">👋 About Me</h3> -->
 
 <p align="center">
   Hi, I'm <b>Nipun Namburi</b> — a Computer Science undergraduate at <b>GITAM (Deemed to be University), Hyderabad</b>.<br/>
-  I enjoy building practical software solutions, autonomous AI agents, backend APIs, and fast full-stack web applications.
-</p>
+  I enjoy building practical software solutions, autonomous AI agents, backend APIs, and fast full-stack web applications.</p>
 
-- 🖥️ Visit my portfolio - **[Portfolio](https://nipunnamburi.runs-on.dev/)**
+<!-- - 🖥️ Visit my portfolio - **[Portfolio](https://nipunnamburi.runs-on.dev/)**
 - 🔭 Currently working on **[AI Code Reviewer](https://github.com/nipunnamburi/ai-code-reviewer)** & **[Enterprise AI Agent](https://github.com/nipunnamburi/enterprise-ai-agent)**
 - 🤖 Interested in **AI/LLM integration**, **backend engineering**, and **scalable web applications**
 - 🌱 Exploring **LangGraph agents**, **hybrid RAG**, **API architecture**, and modern full-stack tooling
 - 💬 Ask me about **Python, Java, TypeScript, FastAPI, SQL, REST APIs & AI integration**
 - 📫 Reach me at **[nipunnamburi@gmail.com](mailto:nipunnamburi@gmail.com)**
 
-<!-- Gradient Divider -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
 <!-- <h3 align="center">📊 GitHub Activity 📊</h3>
 
@@ -52,9 +58,9 @@
 <!-- Gradient Divider -->
 <!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p> --> -->
+</p> -->
 
-<h3 align="center">🧑‍💻 Frequently Used Tech 🧑‍💻</h3>
+<!-- <h3 align="center">🧑‍💻 Frequently Used Tech 🧑‍💻</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -66,12 +72,11 @@
   <sub>Also working with: <b>LangGraph</b> · <b>OpenAI API</b> · <b>pgvector</b> · <b>ONNX Runtime</b> · <b>Pandas</b> · <b>NumPy</b> · <b>REST APIs</b> · <b>MCP</b></sub>
 </p>
 
-<!-- Gradient Divider -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
-<h3 align="center">🚀 Selected Projects 🚀</h3>
+<!-- <h3 align="center">🚀 Selected Projects 🚀</h3>
 
 <p align="center">
   <a href="https://github.com/nipunnamburi/enterprise-ai-agent">
@@ -104,26 +109,13 @@
 
 </div>
 
-<!-- Gradient Divider -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
-<h3 align="center">🤝 Connect With Me 🤝</h3>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nipunnamburi)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nipunnamburi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nipun3.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nipunnamburi@gmail.com)
-
-</div>
-
-<!-- Gradient Divider -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
 
 <div align="center">
   <picture>
@@ -133,8 +125,7 @@
   </picture>
 </div>
 
-<!-- Gradient Divider -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
 </p>
 
@@ -142,7 +133,6 @@
   <sub>Made with ❤️ by <a href="https://portfolio-nipun3.vercel.app"><b>Nipun Namburi</b></a> · <i>Building, learning, and improving one project at a time.</i></sub>
 </div>
 
-<!-- Gradient Divider -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=footer" width="100%" alt="" />
-</p>
+</p> -->
